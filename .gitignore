@@ -1,0 +1,22 @@
+.DS_Store
+xcuserdata/
+DerivedData/
+.build/
+.swiftpm/
+*.xcuserstate
+__pycache__/
+
+# Secrets and signing files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p8
+*.p12
+*.mobileprovision
+service-account*.json
+
+# Real message data
+chat.db*
+sms-import.json
