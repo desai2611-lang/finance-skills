@@ -51,3 +51,7 @@ python3 tools/test_import_mac_messages.py
 ```
 
 All names, amounts and references in the tests and demo data are made up.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
